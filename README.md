@@ -14,3 +14,7 @@
 Assets/
 ├── 01_유니티 에셋(Unity Assets) 적용하기/   # 에셋 스토어를 활용해서 유니티 에셋 적용하기
 ├── 02_상하좌우로 캐릭터 움직이기/         # 스프라이트 이미지로 Idle 상태, Walk 상태 구현하기 
+
+<video width="640" controls>
+  <source src="./02_상하좌우로 캐릭터 움직이기/sample.mp4" type="video/mp4">
+</video>
